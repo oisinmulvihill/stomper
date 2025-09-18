@@ -45,7 +45,7 @@ PackageData = {
 }
 
 
-needed = ['future']
+needed = []
 if sys.version_info < (2, 5):
     needed += [
         'uuid>=1.2',
